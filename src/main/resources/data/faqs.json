@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Where is my booking?",
+    "answer": "Your booking will be confirmed within 24 hours."
+  },
+  {
+    "question": "Cancel my booking",
+    "answer": "You can cancel anytime before 6 PM."
+  },
+  {
+    "question": "Change booking date",
+    "answer": "Please submit a date change request 48 hours before."
+  }
+]
